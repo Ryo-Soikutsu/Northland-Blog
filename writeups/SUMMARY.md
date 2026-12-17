@@ -82,6 +82,10 @@
   * [Device Beyond Expectations](2026/ciss-2026/device-beyond-expectations.md)
   * [The Odd AtoN Out](2026/ciss-2026/the-odd-aton-out.md)
   * [The Cursed Timestamp](2026/ciss-2026/the-cursed-timestamp.md)
+* [BlahajCTF](2026/blahajctf/README.md)
+  * [Free CTFTime Points](2026/blahajctf/free-ctftime-points.md)
+  * [Mandate of Heaven](2026/blahajctf/mandate-of-heaven.md)
+  * [Cute Otters](2026/blahajctf/cute-otters.md)
 
 ## Personal
 
